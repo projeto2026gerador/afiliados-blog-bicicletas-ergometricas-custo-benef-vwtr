@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Bicicletas ergométricas custo benefício Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Bicicletas ergométricas custo benefício Depois de Poucos Meses?"
 pubDate: "2026-12-27"
-heroImage: "/images/por-que-tanta-gente-troca-de-bicicletas-ergometricas-custo-beneficio-depois-de-p.jpg"
+heroImage: "https://images.pexels.com/photos/6388513/pexels-photo-6388513.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas"
   - "Custo Benefício"

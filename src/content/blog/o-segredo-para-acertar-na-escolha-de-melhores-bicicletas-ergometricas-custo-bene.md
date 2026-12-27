@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Melhores bicicletas ergométricas custo beneficio 2025 Sem Depender de Vendedor"
 description: "O Segredo para Acertar na Escolha de Melhores bicicletas ergométricas custo beneficio 2025 Sem Depender de Vendedor"
 pubDate: "2026-12-27"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-melhores-bicicletas-ergometricas-custo-bene.jpg"
+heroImage: "https://images.pexels.com/photos/4162580/pexels-photo-4162580.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "escolha informada"

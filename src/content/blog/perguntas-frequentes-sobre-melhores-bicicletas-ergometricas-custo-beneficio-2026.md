@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Melhores bicicletas ergometricas custo beneficio 2026 Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Melhores bicicletas ergometricas custo beneficio 2026 Respondidas por Especialistas"
 pubDate: "2026-12-27"
-heroImage: "/images/perguntas-frequentes-sobre-melhores-bicicletas-ergometricas-custo-beneficio-2026.jpg"
+heroImage: "https://images.pexels.com/photos/6388518/pexels-photo-6388518.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "perguntas"
   - "frequentes"

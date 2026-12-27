@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Melhores bicicletas ergométricas custo benefício Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Melhores bicicletas ergométricas custo benefício Nos Últimos Meses [2026]"
 pubDate: "2026-12-27"
-heroImage: "/images/tudo-que-mudou-em-melhores-bicicletas-ergometricas-custo-beneficio-nos-ultimos-m.jpg"
+heroImage: "https://images.pexels.com/photos/38882512/pexels-photo-38882512.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "custo benefício"

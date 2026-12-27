@@ -2,7 +2,7 @@
 title: "4 Recursos Indispensáveis que Todo Bom melhores bicicletas ergométricas custo benefício Precisa Ter"
 description: "4 Recursos Indispensáveis que Todo Bom melhores bicicletas ergométricas custo benefício Precisa Ter"
 pubDate: "2026-12-27"
-heroImage: "/images/4-recursos-indispensaveis-que-todo-bom-melhores-bicicletas-ergometricas-custo-be.jpg"
+heroImage: "https://images.pexels.com/photos/7689294/pexels-photo-7689294.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas"
   - "Custo-Benefício"

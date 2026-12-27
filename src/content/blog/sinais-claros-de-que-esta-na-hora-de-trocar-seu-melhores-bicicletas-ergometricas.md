@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Melhores bicicletas ergometricas custo beneficio 2026"
 description: "Sinais Claros de que Está na Hora de Trocar Seu Melhores bicicletas ergometricas custo beneficio 2026"
 pubDate: "2026-12-27"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-melhores-bicicletas-ergometricas.jpg"
+heroImage: "https://images.pexels.com/photos/7690211/pexels-photo-7690211.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bike ergometrica"
   - "melhores opcoes de 2026"

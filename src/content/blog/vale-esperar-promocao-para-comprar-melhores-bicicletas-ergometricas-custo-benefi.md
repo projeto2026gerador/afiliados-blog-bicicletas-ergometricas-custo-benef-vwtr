@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Melhores bicicletas ergometricas custo beneficio 2026 em 2026?"
 description: "Vale Esperar Promoção para Comprar Melhores bicicletas ergometricas custo beneficio 2026 em 2026?"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-esperar-promocao-para-comprar-melhores-bicicletas-ergometricas-custo-benefi.jpg"
+heroImage: "https://images.pexels.com/photos/5878658/pexels-photo-5878658.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "custo benefício"

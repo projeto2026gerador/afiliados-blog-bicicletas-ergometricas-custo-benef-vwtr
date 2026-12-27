@@ -2,7 +2,7 @@
 title: "Como Escolher melhores bicicletas ergométricas custo beneficio 2025 Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher melhores bicicletas ergométricas custo beneficio 2025 Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-27"
-heroImage: "/images/como-escolher-melhores-bicicletas-ergometricas-custo-beneficio-2025-sem-jogar-di.jpg"
+heroImage: "https://images.pexels.com/photos/6388364/pexels-photo-6388364.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "exercícios em casa"

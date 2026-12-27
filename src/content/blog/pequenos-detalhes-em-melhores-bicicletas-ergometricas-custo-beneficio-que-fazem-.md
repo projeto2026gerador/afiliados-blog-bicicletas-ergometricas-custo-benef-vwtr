@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Melhores bicicletas ergométricas custo benefício Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Melhores bicicletas ergométricas custo benefício Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-27"
-heroImage: "/images/pequenos-detalhes-em-melhores-bicicletas-ergometricas-custo-beneficio-que-fazem-.jpg"
+heroImage: "https://images.pexels.com/photos/6551418/pexels-photo-6551418.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "exercícios domiciliares"

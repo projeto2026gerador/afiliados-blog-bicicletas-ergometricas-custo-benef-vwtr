@@ -2,7 +2,7 @@
 title: "Prós e Contras de Bicicletas ergométricas custo benefício: A Verdade Sem Enrolação"
 description: "Prós e Contras de Bicicletas ergométricas custo benefício: A Verdade Sem Enrolação"
 pubDate: "2026-12-27"
-heroImage: "/images/pros-e-contras-de-bicicletas-ergometricas-custo-beneficio-a-verdade-sem-enrolaca.jpg"
+heroImage: "https://images.pexels.com/photos/7689294/pexels-photo-7689294.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "exercícios em casa"

@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Melhores bicicletas ergometricas custo beneficio 2026 Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Melhores bicicletas ergometricas custo beneficio 2026 Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-27"
-heroImage: "/images/como-economizar-na-compra-de-melhores-bicicletas-ergometricas-custo-beneficio-20.jpg"
+heroImage: "https://images.pexels.com/photos/7689294/pexels-photo-7689294.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "treino em casa"

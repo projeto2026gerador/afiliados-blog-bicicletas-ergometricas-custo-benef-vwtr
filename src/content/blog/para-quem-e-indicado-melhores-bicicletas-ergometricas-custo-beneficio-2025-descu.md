@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Melhores bicicletas ergométricas custo beneficio 2025? Descubra se Serve para Você"
 description: "Para Quem É Indicado Melhores bicicletas ergométricas custo beneficio 2025? Descubra se Serve para Você"
 pubDate: "2026-12-27"
-heroImage: "/images/para-quem-e-indicado-melhores-bicicletas-ergometricas-custo-beneficio-2025-descu.jpg"
+heroImage: "https://images.pexels.com/photos/16366501/pexels-photo-16366501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "exercícios em casa"

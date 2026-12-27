@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual melhores bicicletas ergométricas custo benefício Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual melhores bicicletas ergométricas custo benefício Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-27"
-heroImage: "/images/veredito-final-qual-melhores-bicicletas-ergometricas-custo-beneficio-vale-mais-a.jpg"
+heroImage: "https://images.pexels.com/photos/6388518/pexels-photo-6388518.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "equipamentos fitness"

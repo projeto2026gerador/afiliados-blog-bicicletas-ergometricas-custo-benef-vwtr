@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Bicicletas ergométricas custo benefício: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Bicicletas ergométricas custo benefício: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-27"
-heroImage: "/images/barato-vs-premium-em-bicicletas-ergometricas-custo-beneficio-onde-realmente-comp.jpg"
+heroImage: "https://images.pexels.com/photos/4162578/pexels-photo-4162578.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "custo benefício"

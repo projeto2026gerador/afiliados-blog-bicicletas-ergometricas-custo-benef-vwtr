@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Bicicletas ergométricas custo benefício na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Bicicletas ergométricas custo benefício na Prática — Veja o Veredito"
 pubDate: "2026-12-27"
-heroImage: "/images/review-completo-testamos-bicicletas-ergometricas-custo-beneficio-na-pratica-veja.jpg"
+heroImage: "https://images.pexels.com/photos/6388983/pexels-photo-6388983.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergonômica"
   - "custo-benefício"

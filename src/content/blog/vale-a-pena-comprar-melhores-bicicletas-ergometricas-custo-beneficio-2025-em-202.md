@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Melhores bicicletas ergométricas custo beneficio 2025 em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Melhores bicicletas ergométricas custo beneficio 2025 em 2026? Análise Sincera"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-a-pena-comprar-melhores-bicicletas-ergometricas-custo-beneficio-2025-em-202.jpg"
+heroImage: "https://images.pexels.com/photos/5878658/pexels-photo-5878658.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergométricas"
   - "treinamento em casa"

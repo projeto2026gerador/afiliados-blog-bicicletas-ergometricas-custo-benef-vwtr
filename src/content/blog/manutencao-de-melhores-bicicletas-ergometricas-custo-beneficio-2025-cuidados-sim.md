@@ -2,7 +2,7 @@
 title: "Manutenção de Melhores bicicletas ergométricas custo beneficio 2025: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Melhores bicicletas ergométricas custo beneficio 2025: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-27"
-heroImage: "/images/manutencao-de-melhores-bicicletas-ergometricas-custo-beneficio-2025-cuidados-sim.jpg"
+heroImage: "https://images.pexels.com/photos/4162578/pexels-photo-4162578.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "manutenção preventiva"

@@ -2,7 +2,7 @@
 title: "Alternativas a Melhores bicicletas ergométricas custo benefício: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Melhores bicicletas ergométricas custo benefício: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-27"
-heroImage: "/images/alternativas-a-melhores-bicicletas-ergometricas-custo-beneficio-opcoes-economica.jpg"
+heroImage: "https://images.pexels.com/photos/6388450/pexels-photo-6388450.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergométricas"
   - "fitness econômico"

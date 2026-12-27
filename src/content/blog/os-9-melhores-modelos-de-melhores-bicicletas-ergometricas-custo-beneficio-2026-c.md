@@ -2,7 +2,7 @@
 title: "Os 9 Melhores Modelos de Melhores bicicletas ergometricas custo beneficio 2026 com Ótimo Custo-Benefício"
 description: "Os 9 Melhores Modelos de Melhores bicicletas ergometricas custo beneficio 2026 com Ótimo Custo-Benefício"
 pubDate: "2026-12-27"
-heroImage: "/images/os-9-melhores-modelos-de-melhores-bicicletas-ergometricas-custo-beneficio-2026-c.jpg"
+heroImage: "https://images.pexels.com/photos/5878673/pexels-photo-5878673.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergometricas"
   - "custo beneficio"
